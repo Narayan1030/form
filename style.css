@@ -11,6 +11,10 @@ body{
 h1{
     padding: 0 0 0 270px;
     margin-bottom: 20px;
+ position: relative;
+ left: 350px;
+ margin-top: 20px;
+ color: #5e5e63;
 }
 
 .container{
